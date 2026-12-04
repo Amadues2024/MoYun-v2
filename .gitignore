@@ -1,0 +1,4 @@
+.cindy-worktrees/
+collab-tests-tmp/
+.ui-check/
+node_modules/
